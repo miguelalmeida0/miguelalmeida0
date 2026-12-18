@@ -1,0 +1,8 @@
+node_modules
+dist/
+.env*
+.vercel/
+*.mp4
+*.m4v
+*.webm
+.DS_Store
